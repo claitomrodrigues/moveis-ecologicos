@@ -1,0 +1,23 @@
+[33mc8ee32f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m HEAD@{0}: rebase (finish): returning to refs/heads/main
+[33mc8ee32f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m HEAD@{1}: rebase (pick): Alterando textos do banner
+[33mcb5a4d4[m[33m ([m[1;32mdesign[m[33m)[m HEAD@{2}: rebase (start): checkout design
+[33m61b1349[m HEAD@{3}: commit: Alterando textos do banner
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{4}: checkout: moving from design to main
+[33mcb5a4d4[m[33m ([m[1;32mdesign[m[33m)[m HEAD@{5}: commit: Adicionando
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{6}: checkout: moving from main to design
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{7}: checkout: moving from design to main
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{8}: checkout: moving from main to design
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{9}: checkout: moving from design to main
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{10}: checkout: moving from main to design
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{11}: checkout: moving from design to main
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{12}: checkout: moving from main to design
+[33ma9b0043[m[33m ([m[1;31morigin/main[m[33m)[m HEAD@{13}: pull: Fast-forward
+[33m841ec53[m HEAD@{14}: Branch: renamed refs/heads/master to refs/heads/main
+[33m841ec53[m HEAD@{16}: commit: first commit
+[33m62dedec[m HEAD@{17}: reset: moving to 62dedec
+[33m62dedec[m HEAD@{18}: reset: moving to HEAD
+[33m62dedec[m HEAD@{19}: commit: Movendo principal.js
+[33mb8fa6b1[m HEAD@{20}: commit: Removendo página de produtos
+[33m1ff6214[m HEAD@{21}: commit: Pagina de produtos
+[33m19115d9[m HEAD@{22}: commit: Modificando o titulo e o CSS
+[33m0b3d14c[m HEAD@{23}: commit (initial): Commit inicial
